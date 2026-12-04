@@ -32,7 +32,7 @@
         "url-loader": "^2.1.0",
         "webpack": "^4.38.0",
         "css-loader": "3.1.0",
-        "@babel/core": "7.5.5",
+        "@babel/core": "7.29.6",
         "webpack-cleanup-plugin": "^0.5.1",
         "webpack-dev-server": "^3.7.2",
         "webpack-manifest-plugin": "^2.0.4"
